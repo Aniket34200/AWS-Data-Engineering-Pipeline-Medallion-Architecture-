@@ -22,7 +22,7 @@ IAM role used by AWS Glue to execute ETL jobs with required permissions.
     {
       "Effect": "Allow",
       "Action": "iam:PassRole",
-      "Resource": "arn:aws:iam::604475637990:role/e-commerce-glue-permissions"
+      "Resource": "arn:aws:iam::<account-id>:role/e-commerce-glue-permissions"
     }
   ]
 }
